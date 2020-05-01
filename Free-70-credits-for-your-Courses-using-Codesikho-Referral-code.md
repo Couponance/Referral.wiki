@@ -1,4 +1,4 @@
-With our Codesikho Referral code IAJ3GK and get free 70 credits as a new user.  20 credits when you signup and 50 credits when you do any transaction on Codesikho.
+With our Codesikho Referral code **IAJ3GK** and get free 70 credits as a new user.  20 credits when you signup and 50 credits when you do any transaction on Codesikho.
 
 How to use Codesikho Referral code?
 Just use our referral link or enter Codesikho Referral code IAJ3GK in the signup form to earn a 70 credit reward.
